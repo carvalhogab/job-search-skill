@@ -1,0 +1,4 @@
+job_id,company,title,first_seen,decision
+1001,Example Studio,Brand Designer,2026-01-12,yes
+1002,Sample Bank,Product Designer,2026-01-12,no
+1003,Demo Print Co,Packaging Designer,2026-01-12,skipped
