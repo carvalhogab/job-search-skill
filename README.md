@@ -31,17 +31,17 @@ criteria file → search → filter → score → shortlist → my decision → 
 
 | File | What it is |
 |---|---|
-| `skills/job-search/SKILL.md` | The skill itself |
-| `examples/target-criteria.md` | Example criteria |
-| `examples/seen.csv` | Example tracker |
-| `examples/shortlist.md` | Example result |
+| `SKILL.md` | The skill itself |
+| `target-criteria.md` | Example criteria |
+| `seen.csv` | Example tracker |
+| `shortlist.md` | Example result |
 
 All example data is made up.
 
 ## Try it
 
-1. Copy `skills/job-search` into the `.claude/skills` folder of your project.
-2. Copy the criteria example to `profile/target-criteria.md`, edit it, and add your CV as `profile/cv.md`.
+1. Put `SKILL.md` in your project, inside `.claude/skills/job-search/`.
+2. Copy `target-criteria.md` to `profile/target-criteria.md`, edit it, and add your CV as `profile/cv.md`.
 3. Connect Apify through Composio.
 4. Ask Claude: "Find new jobs for me."
 
