@@ -5,7 +5,7 @@
 - Secondary: Visual Designer, Web Designer
 
 ## Location
-Lisbon, or remote within the EU
+Berlin, Germany, or remote within the EU
 
 ## Level
 Mid-level to senior
